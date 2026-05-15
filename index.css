@@ -40,7 +40,7 @@ body::after {
     width: 420px;
     padding: 40px 30px;
 
-    background: rgba(35, 0, 61, 0.55);
+    background: rgba(35, 0, 61, 0.902);
 
     border: 1px solid rgba(255, 255, 255, 0.15);
 
@@ -194,9 +194,56 @@ button:hover {
 
 #dica-display {
     margin-top: 10px;
-
-    color: #d8b4fe;
+    background: #ddbdffce;
+    padding: 5px;
+    border-radius: 5px;
+    color: #2b2b2b;
 
     font-size: 1rem;
     font-weight: bold;
+
+
+    box-shadow:
+        0 0 30px rgb(95, 74, 124),
+        inset 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+
+
+
+
+
+#nivel-select {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 14px;
+
+    margin-top: 10px;
+
+    background: transparent;
+
+    border: 2px solid rgba(255, 255, 255, 0.4);
+
+    border-radius: 12px;
+
+    color: white;
+
+    font-size: 1rem;
+
+    outline: none;
+
+    transition: 0.3s;
+
+    cursor: pointer;
+}
+
+#nivel-select:focus {
+    border-color: #c084fc;
+    box-shadow: 0 0 12px rgba(192, 132, 252, 0.6);
+}
+
+/* deixa as opções mais bonitas (quando abrir o dropdown) */
+#nivel-select option {
+    color: black;
 }
